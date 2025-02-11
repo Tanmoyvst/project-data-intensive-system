@@ -11,8 +11,10 @@ CORS(app)
 #model = joblib.load("baseline_model.pkl")
 models = {
     "baseline_model": joblib.load("baseline_model.pkl"),
-    "advanced_model": joblib.load("advanced_model.pkl"),
-    "experimental_model": joblib.load("experimental_model.pkl")
+    "feature_selected_model": joblib.load("feature_selected_model.pkl"),
+    "linear_regression_model": joblib.load("linear_regression_model.pkl"),
+    "nasm_model": joblib.load("nasm_model.pkl"),
+    "symmetry_model": joblib.load("symmetry_model.pkl")
 }
 
 @app.route('/')
