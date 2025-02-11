@@ -4,8 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="1aadc82c-85c9-45f8-935f-e31aa6be5fc3" name="Changes" comment="fixed for model loads">
-      <change afterPath="$PROJECT_DIR$/baseline_model_v2.pkl" afterDir="false" />
+    <list default="true" id="1aadc82c-85c9-45f8-935f-e31aa6be5fc3" name="Changes" comment="fixed for model loads 2">
+      <change afterPath="$PROJECT_DIR$/baseline_model_final.pkl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/baseline_model_modified.pkl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scaler_final.pkl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scaler_modified.pkl" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app.py" beforeDir="false" afterPath="$PROJECT_DIR$/app.py" afterDir="false" />
     </list>
@@ -64,25 +67,29 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
-    &quot;Flask server.Flask (app.py).executor&quot;: &quot;Run&quot;,
-    &quot;Flask server.ProjectDataIntensiveSystem.executor&quot;: &quot;Run&quot;,
-    &quot;Python.app.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;development&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;advanced.settings&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "Flask server.Flask (app.py).executor": "Run",
+    "Flask server.ProjectDataIntensiveSystem.executor": "Run",
+    "Python.app.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "Merging development",
+    "last_opened_file_path": "C:/Users/Ashidow/PycharmProjects/ProjectDataIntensiveSystem",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "advanced.settings",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Ashidow\PycharmProjects\ProjectDataIntensiveSystem" />
+    </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\Ashidow\PycharmProjects\ProjectDataIntensiveSystem" />
     </key>
@@ -168,7 +175,7 @@
       <updated>1738087511122</updated>
       <workItem from="1738087512137" duration="1877000" />
       <workItem from="1738089604196" duration="9078000" />
-      <workItem from="1739209395608" duration="5759000" />
+      <workItem from="1739209395608" duration="9096000" />
     </task>
     <task id="LOCAL-00001" summary="hello world program">
       <option name="closed" value="true" />
@@ -218,7 +225,15 @@
       <option name="project" value="LOCAL" />
       <updated>1739303656416</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="fixed for model loads 2">
+      <option name="closed" value="true" />
+      <created>1739309438522</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1739309438522</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -253,10 +268,11 @@
     <MESSAGE value="workspace modifications" />
     <MESSAGE value="workspace modified with ci/cd" />
     <MESSAGE value="fixed for model loads" />
-    <option name="LAST_COMMIT_MESSAGE" value="fixed for model loads" />
+    <MESSAGE value="fixed for model loads 2" />
+    <option name="LAST_COMMIT_MESSAGE" value="fixed for model loads 2" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/ProjectDataIntensiveSystem$app.coverage" NAME="app Coverage Results" MODIFIED="1739305732444" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ProjectDataIntensiveSystem$app.coverage" NAME="app Coverage Results" MODIFIED="1739311467374" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/ProjectDataIntensiveSystem$ProjectDataIntensiveSystem.coverage" NAME="ProjectDataIntensiveSystem Coverage Results" MODIFIED="1738740436175" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="" />
     <SUITE FILE_PATH="coverage/ProjectDataIntensiveSystem$Flask__app_py_.coverage" NAME="Flask (app.py) Coverage Results" MODIFIED="1738740527296" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="" />
   </component>
