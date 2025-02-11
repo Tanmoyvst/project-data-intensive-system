@@ -18,6 +18,11 @@ models = {
     "symmetry_model": joblib.load("symmetry_model.pkl")
 }
 
+###############################################################
+#Load classification model for weakest link detection
+#classification_model = joblib.load("classification_model.pkl")
+###############################################################
+
 @app.route('/')
 def hello_world():
     return render_template('homepage.html')
@@ -52,6 +57,23 @@ def predict():
     #just for testing the dummy api
     #return jsonify({"expert_score": 85.3})
 
+#########################################################################################
+#Start classify weakest end point
+
+#@app.route("/classify", methods=["POST"])
+#def classify():
+#    """Classify weakest link based on 38 predictors"""
+#    data = request.get_json()
+#    features = np.array(data["features"]).reshape(1, -1)  # Ensure input is 38 values
+#
+#    if len(features[0]) != 38:
+#        return jsonify({"error": "Invalid input, expected 38 features"}), 400
+#
+#    classification = classification_model.predict(features)
+#   return jsonify({"weakest_link": int(classification[0])})
+
+#End classify weakest end point
+#########################################################################################
 
 #if __name__ == '__main__':
 #    app.run()

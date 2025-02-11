@@ -35,6 +35,28 @@
             document.getElementById("result").innerHTML = 
                 `<div class="alert alert-success mt-3">Expert Score (${modelName}): <strong>${result.expert_score}</strong></div>`;
         }
+
+        ///////////////////////////////////////////////////////////////////////////////////////////////////////
+        //Classify Weakest Link Function
+        // async function classifyWeakestLink() {
+        //     let features = document.getElementById("classificationFeatures").value.split(",").map(Number);
+
+        //     if (features.length !== 38 || features.some(isNaN)) {
+        //         document.getElementById("classificationResult").innerHTML = `<div class="alert alert-danger mt-3">Please enter exactly 38 numerical values.</div>`;
+        //         return;
+        //     }
+
+        //     let response = await fetch("http://127.0.0.1:5001/classify", {
+        //         method: "POST",
+        //         headers: { "Content-Type": "application/json" },
+        //         body: JSON.stringify({ features: features })
+        //     });
+
+        //     let result = await response.json();
+        //     document.getElementById("classificationResult").innerHTML = `<div class="alert alert-warning mt-3">Weakest Link Classification: <strong>${result.weakest_link}</strong></div>`;
+        // }
+        //////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
     </script>
 </head>
 <body class="bg-light">
@@ -65,6 +87,23 @@
 
             <div id="result"></div>
         </div>
+
+        <!-- UI for Weakest Classify -->
+        <!-- <div class="card shadow p-4 mt-4">
+            <h2 class="text-center mb-4">Weakest Link Classification</h2>
+
+            <div class="mb-3">
+                <label for="classificationFeatures" class="form-label">Enter 38 Features (comma-separated)</label>
+                <input type="text" id="classificationFeatures" class="form-control" placeholder="e.g., 0.5, 1.2, ..., 3.8">
+            </div>
+
+            <div class="d-grid">
+                <button onclick="classifyWeakestLink()" class="btn btn-warning">Classify</button>
+            </div>
+
+            <div id="classificationResult"></div>
+        </div> -->
+
     </div>
 
     <!-- Bootstrap JS -->
