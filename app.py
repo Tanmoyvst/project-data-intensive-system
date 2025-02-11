@@ -2,6 +2,7 @@ import joblib
 from flask import Flask, render_template, request, jsonify
 from flask_cors import CORS 
 import numpy as np
+import pandas as pd 
 
 
 app = Flask(__name__)
@@ -28,15 +29,15 @@ def test_model():
 @app.route("/predict", methods=["POST"])
 def predict():
     data = request.get_json()
-    features = np.array(data["features"]).reshape(1, -1)
+    #features = np.array(data["features"]).reshape(1, -1)
     model_name = data.get("model", "baseline_model")
 
-        # Ensure the selected model exists
+    # Ensure the selected model exists
     if model_name not in models:
         return jsonify({"error": "Model not found"}), 400
     
     # Make prediction
-    prediction = models[model_name].predict(features)
+    prediction = models[model_name].predict(pd.DataFrame(data["features"]))
     return jsonify({"expert_score": float(prediction[0])})
 
     #just for testing the dummy api
