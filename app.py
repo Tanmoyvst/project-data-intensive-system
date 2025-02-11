@@ -8,7 +8,12 @@ app = Flask(__name__)
 CORS(app)
 
 #trained model
-model = joblib.load("baseline_model.pkl")
+#model = joblib.load("baseline_model.pkl")
+models = {
+    "baseline_model": joblib.load("baseline_model.pkl"),
+    "advanced_model": joblib.load("advanced_model.pkl"),
+    "experimental_model": joblib.load("experimental_model.pkl")
+}
 
 @app.route('/')
 def hello_world():
@@ -22,7 +27,14 @@ def test_model():
 def predict():
     data = request.get_json()
     features = np.array(data["features"]).reshape(1, -1)
-    prediction = model.predict(features)
+    model_name = data.get("model", "baseline_model")
+
+        # Ensure the selected model exists
+    if model_name not in models:
+        return jsonify({"error": "Model not found"}), 400
+    
+    # Make prediction
+    prediction = models[model_name].predict(features)
     return jsonify({"expert_score": float(prediction[0])})
 
     #just for testing the dummy api
