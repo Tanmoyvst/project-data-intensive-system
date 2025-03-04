@@ -3,7 +3,7 @@ export default function Menu({ selectedRegression, setSelectedRegression }) {
       <nav className="bg-gray-800 text-white p-4">
         <div className="container mx-auto flex justify-between items-center">
           <h1 className="text-xl font-bold">Regression Analysis</h1>
-          <div>
+          {/* <div>
             <select
               value={selectedRegression}
               onChange={(e) => setSelectedRegression(e.target.value)}
@@ -12,7 +12,7 @@ export default function Menu({ selectedRegression, setSelectedRegression }) {
               <option value="linear">Linear Regression</option>
               <option value="logistic">Logistic Regression</option>
             </select>
-          </div>
+          </div> */}
         </div>
       </nav>
     )

@@ -1,7 +1,7 @@
 export default function SelectionList({ options, selectedOption, setSelectedOption }) {
     return (
       <div>
-        <h2 className="text-lg font-semibold mb-2">Select an option:</h2>
+        {/* <h2 className="text-lg font-semibold mb-2">Select an option:</h2> */}
         <select
           value={selectedOption}
           onChange={(e) => setSelectedOption(e.target.value)}

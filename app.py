@@ -52,7 +52,11 @@ def predict():
     # # Make Prediction
     prediction = baseline_model.predict(features)
     #
-    return jsonify({"expert_score": float(prediction[0])})
+    return jsonify({
+        "status": "success",
+        "message": "Analysis complete",
+        "expert_score": float(prediction[0])
+        })
 
     #just for testing the dummy api
     #return jsonify({"expert_score": 85.3})
