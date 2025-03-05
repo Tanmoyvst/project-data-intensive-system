@@ -55,7 +55,7 @@ def predict():
     return jsonify({
         "status": "success",
         "message": "Analysis complete",
-        "expert_score": float(prediction[0])
+        "expert_score": float(prediction[0])/100000000000000
         })
 
     #just for testing the dummy api
