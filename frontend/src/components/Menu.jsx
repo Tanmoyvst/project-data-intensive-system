@@ -2,7 +2,7 @@ export default function Menu({ selectedRegression, setSelectedRegression }) {
     return (
       <nav className="bg-gray-800 text-white p-4">
         <div className="container mx-auto flex justify-between items-center">
-          <h1 className="text-xl font-bold">Regression Analysis</h1>
+          <h1 className="text-xl font-bold">Project in Data intensive system</h1>
           {/* <div>
             <select
               value={selectedRegression}
