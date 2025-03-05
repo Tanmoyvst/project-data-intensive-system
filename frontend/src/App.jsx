@@ -61,35 +61,80 @@ function App() {
     setFile(uploadedFile)
   }
 
+  // const handleSubmit = async () => {
+  //   if (!selectedOption) {
+  //     alert("Please upload a file and select an option")
+  //     return
+  //   }
+  //   let features = featuresEntered.split(",").map(Number);
+  //   console.log(features);
+  //   if (features.some(isNaN)) {
+  //         alert("Please enter valid numerical values.");
+  //         return;
+  // }
+
+  //   const formData = new FormData()
+  //   //formData.append("file", file)
+  //   formData.append("option", selectedOption)
+  //   formData.append("regressionType", selectedRegression)
+  //   formData.append("features",features);
+
+
+  //   try {
+  //     // Replace with your actual API endpoint
+  //     const response = await fetch("http://127.0.0.1:5001/predict", {
+  //       method: "POST",
+  //       body: formData,
+  //     })
+
+  //     const data = await response.json()
+  //     setResults(data)
+  //   } catch (error) {
+  //     console.error("Failed to analyze:", error)
+  //     // Add some sample results for testing
+  //     setResults({
+  //       status: "success",
+  //       message: "Analysis complete",
+  //       data: {
+  //         coefficient: 0.856,
+  //         intercept: 2.345,
+  //         r_squared: 0.789,
+  //       },
+  //     })
+  //   }
+  // }
+
   const handleSubmit = async () => {
     if (!selectedOption) {
-      alert("Please upload a file and select an option")
-      return
+      alert("Please upload a file and select an option");
+      return;
     }
-    let features = featuresEntered.value.split(",").map(Number);
+    
+    let features = featuresEntered.split(",").map(Number);
     if (features.some(isNaN)) {
-          alert("Please enter valid numerical values.");
-          return;
-  }
-
-    const formData = new FormData()
-    //formData.append("file", file)
-    formData.append("option", selectedOption)
-    formData.append("regressionType", selectedRegression)
-    formData.append("features",features);
-
-
+      alert("Please enter valid numerical values.");
+      return;
+    }
+  
+    const requestData = {
+      option: selectedOption,
+      regressionType: selectedRegression,
+      features: features
+    };
+  
     try {
-      // Replace with your actual API endpoint
       const response = await fetch("http://127.0.0.1:5001/predict", {
         method: "POST",
-        body: formData,
-      })
-
-      const data = await response.json()
-      setResults(data)
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(requestData),
+      });
+  
+      const data = await response.json();
+      setResults(data);
     } catch (error) {
-      console.error("Failed to analyze:", error)
+      console.error("Failed to analyze:", error);
       // Add some sample results for testing
       setResults({
         status: "success",
@@ -99,9 +144,10 @@ function App() {
           intercept: 2.345,
           r_squared: 0.789,
         },
-      })
+      });
     }
-  }
+  };
+  
 
   return (
     <div className="flex flex-col min-h-screen bg-gray-50">
